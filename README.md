@@ -11,6 +11,11 @@ I write about AI/ML infrastructure and local inference on Medium as I build thin
 - **Local-first inference tooling**: a proxy that routes between local and cloud models based on how confident the local model is
 - **Agentic AI experiments**: MCP servers, LangGraph agents, and developer tooling
 
+## 🤝 Open Source
+
+- **[stacklok/toolhive](https://github.com/stacklok/toolhive)** (Go): added an opt-in read-only root filesystem for MCP servers running on Docker and Podman. [PR #7128](https://github.com/stacklok/toolhive/pull/7128), merged and shipped in v0.66.0
+- **[rclone/rclone](https://github.com/rclone/rclone)** (Go): fixed `--ftp-force-list-hidden` listing the root folder instead of the requested one on FRITZ!Box FTP servers. [PR #10380](https://github.com/rclone/rclone/pull/10380), confirmed by the reporter, in review
+
 ## 🧠 Interests
 
 `GenAI` `LLMs` `RAG` `Agentic AI` `MCP` `MLOps` `Computer Vision` `Fine-tuning`
@@ -18,7 +23,7 @@ I write about AI/ML infrastructure and local inference on Medium as I build thin
 ## 🛠️ Tech Stack
 
 **Languages**
-![Python](https://img.shields.io/badge/Python-000000?style=flat&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-000000?style=flat&logo=c-sharp&logoColor=white) ![C++](https://img.shields.io/badge/C++-000000?style=flat&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-000000?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=white) ![R](https://img.shields.io/badge/R-000000?style=flat&logo=r&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000000?style=flat&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-000000?style=flat&logo=c-sharp&logoColor=white) ![C++](https://img.shields.io/badge/C++-000000?style=flat&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-000000?style=flat&logo=openjdk&logoColor=white) ![Go](https://img.shields.io/badge/Go-000000?style=flat&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=white) ![R](https://img.shields.io/badge/R-000000?style=flat&logo=r&logoColor=white)
 
 **AI / ML**
 ![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=flat&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-000000?style=flat&logo=tensorflow&logoColor=white) ![scikit--learn](https://img.shields.io/badge/scikit--learn-000000?style=flat&logo=scikitlearn&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-000000?style=flat&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat&logo=fastapi&logoColor=white)
