@@ -2,47 +2,50 @@
 
 Software Engineer at a full-time job using .NET and Angular. Outside of that I build with GenAI, LLMs, RAG, agentic systems, and MCP, usually on my own laptop's GPU instead of cloud compute.
 
-I write about AI/ML infrastructure and local inference on Medium as I build things.
+I write about AI/ML infrastructure and local inference on Medium and dev.to as I build things.
+
+## ⭐ Featured Projects
+
+| Project | What it is |
+| --- | --- |
+| **[mini-vllm](https://github.com/sathvik8317/mini-vllm)** | LLM inference engine from scratch: paged KV cache, continuous batching, prefix caching, CUDA-graph decode. 9x HF `generate()` throughput on a 4 GB laptop GPU |
+| **[kv-compress](https://github.com/sathvik8317/kv-compress)** | H2O, SnapKV, StreamingLLM and KIVI (INT8/4/2) KV-cache compression, measured on needle-in-a-haystack and LongBench |
+| **[X-ray pneumonia (live demo)](https://huggingface.co/spaces/sathvik8317/xray-pneumonia-wasm)** | Chest X-ray classifier running fully in the browser with Rust + WASM. [Code](https://github.com/sathvik8317/X-ray-Image-Classification) |
+| **[ChatPDF](https://github.com/sathvik8317/ChatPDF-AI-Powered-Document-Q-A-System)** | Local PDF Q&A with citations, hybrid search and reranking. Table-aware chunking took the eval from 96% to 100% |
+| **[graph-notes](https://github.com/sathvik8317/graph-notes)** | Notes app inside a physics simulation: recency gravity, drag-to-link, time-travel replay. Barnes-Hut engine in a Web Worker |
+| **[lossless-check](https://sathvik8317.github.io/lossless-check/)** | Finds fake FLACs in your browser (MP3 transcodes, upsampled Hi-Res). Nothing is uploaded. [Code](https://github.com/sathvik8317/lossless-check) |
 
 ## 🚀 What I'm Working On
 
-- **Multimodal search**: hybrid retrieval combining dense embeddings, RRF, and reranking, with tree-sitter code chunking
-- **Observability platform**: a self-hosted monitoring stack on Grafana, Loki, Prometheus, and nginx
-- **Local-first inference tooling**: a proxy that routes between local and cloud models based on how confident the local model is
-- **Agentic AI experiments**: MCP servers, LangGraph agents, and developer tooling
+- **Kaggle**: [ForkPref](https://www.kaggle.com/models/sathvikkonda/forkpref), a forked-attention preference model for Chatbot Arena battles (LB 0.893, rank 66/325, competition data only), plus Google's quantum circuit compilation and Santa 2026 competitions
+- **Android apps**: offline Kotlin + Jetpack Compose apps, a spending tracker and a coin and note diary
+- **Agent harness**: a Claude Code-style agent loop built from raw tool use, with an offline eval suite
+- **Local music player**: bit-exact FLAC playback, true-peak leveling and Auto EQ
 
 ## 🤝 Open Source
 
 - **[stacklok/toolhive](https://github.com/stacklok/toolhive)** (Go): added an opt-in read-only root filesystem for MCP servers running on Docker and Podman. [PR #7128](https://github.com/stacklok/toolhive/pull/7128), merged and shipped in v0.66.0
 - **[rclone/rclone](https://github.com/rclone/rclone)** (Go): fixed `--ftp-force-list-hidden` listing the root folder instead of the requested one on FRITZ!Box FTP servers. [PR #10380](https://github.com/rclone/rclone/pull/10380), confirmed by the reporter, in review
+- **[google/gvisor](https://github.com/google/gvisor)** (Go): made `waitid(P_PIDFD)` return `ECHILD` instead of `ESRCH` for an already-reaped child, matching Linux. [PR #18008](https://github.com/google/gvisor/pull/18008), in review
 
 ## 🧠 Interests
 
-`GenAI` `LLMs` `RAG` `Agentic AI` `MCP` `MLOps` `Computer Vision` `Fine-tuning`
+`GenAI` `LLMs` `LLM Inference` `RAG` `Agentic AI` `MCP` `Computer Vision` `Fine-tuning`
 
 ## 🛠️ Tech Stack
 
 **Languages**
-![Python](https://img.shields.io/badge/Python-000000?style=flat&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-000000?style=flat&logo=c-sharp&logoColor=white) ![C++](https://img.shields.io/badge/C++-000000?style=flat&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-000000?style=flat&logo=openjdk&logoColor=white) ![Go](https://img.shields.io/badge/Go-000000?style=flat&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=white) ![R](https://img.shields.io/badge/R-000000?style=flat&logo=r&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000000?style=flat&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-000000?style=flat&logo=c-sharp&logoColor=white) ![Go](https://img.shields.io/badge/Go-000000?style=flat&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-000000?style=flat&logo=kotlin&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=white) ![C++](https://img.shields.io/badge/C++-000000?style=flat&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-000000?style=flat&logo=openjdk&logoColor=white)
 
 **AI / ML**
-![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=flat&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-000000?style=flat&logo=tensorflow&logoColor=white) ![scikit--learn](https://img.shields.io/badge/scikit--learn-000000?style=flat&logo=scikitlearn&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-000000?style=flat&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat&logo=fastapi&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=flat&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-000000?style=flat&logo=tensorflow&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-000000?style=flat&logo=huggingface&logoColor=white) ![scikit--learn](https://img.shields.io/badge/scikit--learn-000000?style=flat&logo=scikitlearn&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-000000?style=flat&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat&logo=fastapi&logoColor=white)
 
-**Web & Backend**
-![.NET](https://img.shields.io/badge/.NET-000000?style=flat&logo=dotnet&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-000000?style=flat&logo=angular&logoColor=white) ![Django](https://img.shields.io/badge/Django-000000?style=flat&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+**Web, Mobile & Backend**
+![.NET](https://img.shields.io/badge/.NET-000000?style=flat&logo=dotnet&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-000000?style=flat&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-000000?style=flat&logo=react&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-000000?style=flat&logo=jetpackcompose&logoColor=white) ![WebAssembly](https://img.shields.io/badge/WebAssembly-000000?style=flat&logo=webassembly&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 
 **Data & Infra**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-000000?style=flat&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-000000?style=flat&logo=docker&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-000000?style=flat&logo=grafana&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-000000?style=flat&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-000000?style=flat&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-000000?style=flat&logo=docker&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-000000?style=flat&logo=supabase&logoColor=white)
 
 ## 🌐 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sathvik-konda-b890121a1) [![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://medium.com/@sathvik8317) [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/sathvik8317) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-000000?style=flat&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/15470810/sathvik-k) [![Email](https://img.shields.io/badge/Email-000000?style=flat&logo=gmail&logoColor=white)](mailto:sathvik8317@gmail.com)
-
-## 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=sathvik8317&theme=default&hide_border=true&count_private=false&show_icons=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sathvik8317&theme=default&hide_border=true&layout=compact" alt="Top Languages" height="165"/>
-</p>
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sathvik8317&theme=default&hide_border=true)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=netlify&logoColor=white)](https://sathvik-konda-portfolio.netlify.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sathvik-konda-b890121a1) [![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://medium.com/@sathvik8317) [![dev.to](https://img.shields.io/badge/dev.to-000000?style=flat&logo=devdotto&logoColor=white)](https://dev.to/builtbysathvik) [![Kaggle](https://img.shields.io/badge/Kaggle-000000?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/sathvikkonda) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-000000?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/sathvik8317) [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/sathvik8317) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-000000?style=flat&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/15470810/sathvik-k) [![Email](https://img.shields.io/badge/Email-000000?style=flat&logo=gmail&logoColor=white)](mailto:sathvik8317@gmail.com)
