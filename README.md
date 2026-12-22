@@ -17,7 +17,8 @@ I write about AI/ML infrastructure and local inference on Medium and dev.to as I
 
 ## 🚀 What I'm Working On
 
-- **Kaggle**: [ForkPref](https://www.kaggle.com/models/sathvikkonda/forkpref), a forked-attention preference model for Chatbot Arena battles (LB 0.893, rank 66/325, competition data only), plus Google's quantum circuit compilation and Santa 2026 competitions
+- **Kaggle**: bronze medal in [Enveda CASMI 2026](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra) (513th of 7,275, identifying molecules from mass spectra, built on a public notebook). Now competing in Google's [quantum circuit compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) and [Santa 2026](https://www.kaggle.com/competitions/santa-2026)
+- **ForkPref**: a [forked-attention preference model](https://www.kaggle.com/models/sathvikkonda/forkpref) for Chatbot Arena battles (0.893 log loss on the Kaggle leaderboard, competition data only)
 - **Android apps**: offline Kotlin + Jetpack Compose apps, a spending tracker and a coin and note diary
 - **Agent harness**: a Claude Code-style agent loop built from raw tool use, with an offline eval suite
 - **Local music player**: bit-exact FLAC playback, true-peak leveling and Auto EQ
