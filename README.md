@@ -27,6 +27,7 @@ I write about AI/ML infrastructure and local inference on Medium and dev.to as I
 
 - **[stacklok/toolhive](https://github.com/stacklok/toolhive)** (Go): added an opt-in read-only root filesystem for MCP servers running on Docker and Podman. [PR #7128](https://github.com/stacklok/toolhive/pull/7128), merged and shipped in v0.66.0
 - **[gvisor/gvisor](https://github.com/gvisor/gvisor)** (Go): made `waitid(P_PIDFD)` return `ECHILD` instead of `ESRCH` for an already-reaped child, matching Linux (found by Rust std tests). [PR #18008](https://github.com/gvisor/gvisor/pull/18008), merged
+- **[uber/causalml](https://github.com/uber/causalml)** (Python): fixed a crash in the sensitivity analysis summary when a custom `alpha_range` has no 0. [PR #1153](https://github.com/uber/causalml/pull/1153), merged
 - **[rclone/rclone](https://github.com/rclone/rclone)** (Go): fixed `--ftp-force-list-hidden` listing the root folder instead of the requested one on FRITZ!Box FTP servers. [PR #10380](https://github.com/rclone/rclone/pull/10380), confirmed by the reporter, in review
 - **[m1k1o/neko](https://github.com/m1k1o/neko)** (Go, C, TypeScript): pointer lock with relative mouse moves, so mouse-look in games works in the remote browser. [PR #760](https://github.com/m1k1o/neko/pull/760), in review
 - **[amzn/pecos](https://github.com/amzn/pecos)** (Python): replaced the deprecated `transformers.AdamW` with `torch.optim.AdamW` in XR-Transformer, keeping the old zero weight-decay default. [PR #319](https://github.com/amzn/pecos/pull/319), in review
